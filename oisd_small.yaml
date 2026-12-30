@@ -1,9 +1,9 @@
-# Version: 202612291916
+# Version: 202612300309
 # Title: oisd small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
-# Entries: 71045
-# Last modified: 2026-12-29T19:16:33+0000
+# Entries: 71044
+# Last modified: 2026-12-30T03:09:02+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -3674,7 +3674,6 @@ payload:
   - DOMAIN-SUFFIX,accountshierarchyprice.com
   - DOMAIN-SUFFIX,accountsmineralstretch.com
   - DOMAIN-SUFFIX,accountsuffering.com
-  - DOMAIN-SUFFIX,accountut.com
   - DOMAIN-SUFFIX,accscdn.m.taobao.com
   - DOMAIN-SUFFIX,accumulatecarefullysuction.com
   - DOMAIN-SUFFIX,accumulategrownupcasino.com
@@ -10623,6 +10622,7 @@ payload:
   - DOMAIN-SUFFIX,bbbtrcmllotmf.website
   - DOMAIN-SUFFIX,bbbvysurvjwpp.space
   - DOMAIN-SUFFIX,bbc-reporting-api.app
+  - DOMAIN-SUFFIX,bbcf2be727.com
   - DOMAIN-SUFFIX,bbcrgate.com
   - DOMAIN-SUFFIX,bbcwebhosting.com
   - DOMAIN-SUFFIX,bbd834il.de
@@ -13541,7 +13541,6 @@ payload:
   - DOMAIN-SUFFIX,ccc9c93083.com
   - DOMAIN-SUFFIX,ccduakllmbcap.site
   - DOMAIN-SUFFIX,cceotabubmypm.online
-  - DOMAIN-SUFFIX,ccf46908dd.bbcf2be727.com
   - DOMAIN-SUFFIX,ccfebb7661.38b75d2c1e.com
   - DOMAIN-SUFFIX,ccgateway.net
   - DOMAIN-SUFFIX,ccgcg.com
