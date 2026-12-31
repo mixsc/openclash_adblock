@@ -1,9 +1,9 @@
-# Version: 202612301818
+# Version: 202612310210
 # Title: oisd small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
-# Entries: 71305
-# Last modified: 2026-12-30T18:18:46+0000
+# Entries: 71297
+# Last modified: 2026-12-31T02:10:10+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -264,6 +264,7 @@ payload:
   - DOMAIN-SUFFIX,10b68222ab.com
   - DOMAIN-SUFFIX,10bet.com
   - DOMAIN-SUFFIX,10dc04504e.com
+  - DOMAIN-SUFFIX,10e7c46519.com
   - DOMAIN-SUFFIX,10eni3ogoo.com
   - DOMAIN-SUFFIX,10f8fc8a55.com
   - DOMAIN-SUFFIX,10q6e9ne5.de
@@ -1794,7 +1795,6 @@ payload:
   - DOMAIN-SUFFIX,54ads.com
   - DOMAIN-SUFFIX,54c1aae895.f4cd8a8bf0.com
   - DOMAIN-SUFFIX,54igqsjd9.com
-  - DOMAIN-SUFFIX,54y75qvw8ojzkh.rest
   - DOMAIN-SUFFIX,553bce7071.com
   - DOMAIN-SUFFIX,55726zubo56686.com
   - DOMAIN-SUFFIX,557lhrqr422uvcx9.cyou
@@ -2131,7 +2131,6 @@ payload:
   - DOMAIN-SUFFIX,6aontlsdf.com
   - DOMAIN-SUFFIX,6aoodbdx94.com
   - DOMAIN-SUFFIX,6aqqzbehy.com
-  - DOMAIN-SUFFIX,6b2e6fbd65.10e7c46519.com
   - DOMAIN-SUFFIX,6b8emvi3ya.com
   - DOMAIN-SUFFIX,6b9wbbjf5s.com
   - DOMAIN-SUFFIX,6bby3wbhpm4rw2v59.cyou
@@ -10981,7 +10980,6 @@ payload:
   - DOMAIN-SUFFIX,belamicash.com
   - DOMAIN-SUFFIX,belated-knowledge.pro
   - DOMAIN-SUFFIX,belatedexternal.com
-  - DOMAIN-SUFFIX,belateprius.com
   - DOMAIN-SUFFIX,belavoplay.com
   - DOMAIN-SUFFIX,beldooschae.com
   - DOMAIN-SUFFIX,belfrybreathrich.com
@@ -14519,7 +14517,6 @@ payload:
   - DOMAIN-SUFFIX,clerumzanana.rest
   - DOMAIN-SUFFIX,cletkgeeyjqsu.space
   - DOMAIN-SUFFIX,cleverads.vn
-  - DOMAIN-SUFFIX,cleverbasin.biz
   - DOMAIN-SUFFIX,cleverbasin.com
   - DOMAIN-SUFFIX,cleverdonut.biz
   - DOMAIN-SUFFIX,clevernet.vn
@@ -22601,7 +22598,6 @@ payload:
   - DOMAIN-SUFFIX,evanescentedge.com
   - DOMAIN-SUFFIX,evasiuywadnox.space
   - DOMAIN-SUFFIX,evatvzddhevko.online
-  - DOMAIN-SUFFIX,evb27tovbk5qkf8f6zo.cfd
   - DOMAIN-SUFFIX,evcicfdxqjncw.online
   - DOMAIN-SUFFIX,evcvjikcfwqesx.com
   - DOMAIN-SUFFIX,eveabberantprovide.com
@@ -23637,7 +23633,6 @@ payload:
   - DOMAIN-SUFFIX,feedperfect.com
   - DOMAIN-SUFFIX,feeds.videosz.com
   - DOMAIN-SUFFIX,feedyourheadmag.com
-  - DOMAIN-SUFFIX,feezeveenasweedow.cyou
   - DOMAIN-SUFFIX,fefupklsamwme.online
   - DOMAIN-SUFFIX,fegarythack.cfd
   - DOMAIN-SUFFIX,fegbzyfhjrthb.space
@@ -26779,7 +26774,6 @@ payload:
   - DOMAIN-SUFFIX,govfhrimbmzvt.store
   - DOMAIN-SUFFIX,govisibl.io
   - DOMAIN-SUFFIX,govtax.com
-  - DOMAIN-SUFFIX,govynsby.click
   - DOMAIN-SUFFIX,govzzpzvfwctr.site
   - DOMAIN-SUFFIX,gowanslased.rest
   - DOMAIN-SUFFIX,goweb.de
@@ -40666,7 +40660,6 @@ payload:
   - DOMAIN-SUFFIX,movspmlmujhmbo.com
   - DOMAIN-SUFFIX,mowayazmagacp.space
   - DOMAIN-SUFFIX,mowcoordinateegypt.com
-  - DOMAIN-SUFFIX,mowieexpiatesyrmian.cyou
   - DOMAIN-SUFFIX,mox.tv
   - DOMAIN-SUFFIX,moyslovar.ru
   - DOMAIN-SUFFIX,mozgvya.com
@@ -65370,7 +65363,6 @@ payload:
   - DOMAIN-SUFFIX,weekendpolitely.com
   - DOMAIN-SUFFIX,weekheadlong.com
   - DOMAIN-SUFFIX,weeoffer.com
-  - DOMAIN-SUFFIX,weepierrearm.cyou
   - DOMAIN-SUFFIX,weepy-fail.pro
   - DOMAIN-SUFFIX,wefk2dgegr.com
   - DOMAIN-SUFFIX,wefkwoflhslza.online
